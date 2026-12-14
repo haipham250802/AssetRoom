@@ -1,0 +1,593 @@
+{
+  "level": 13,
+  "background": "clothes_remastered",
+  "unique_item_images": 146,
+  "item_instances": 177,
+  "missing": [],
+  "items": [
+    {
+      "image": "items/1003-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1003-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-10.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-13.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-14.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1004-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-2.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1010-3.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1010-8.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1042-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1042-16.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1042-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1043-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1043-15.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1043-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1043-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1043-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1043-7.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1047-16.png",
+      "instances": 3
+    },
+    {
+      "image": "items/1047-2.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1121-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1121-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-10.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-13.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1122-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1123-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-3.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-5.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1124-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1124-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-10.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-13.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-14.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1125-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1126-3.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1126-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1126-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1126-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-10.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-12.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-3.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1127-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1129-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1129-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1129-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1129-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1131-11.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1131-2.png",
+      "instances": 3
+    },
+    {
+      "image": "items/1131-3.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1131-4.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1132-1.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1132-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1132-3.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1132-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1132-5.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1132-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1140-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1140-11.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1140-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1140-4.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1140-5.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1140-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1299-1.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1299-2.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1299-3.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1299-4.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1432-12.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-13.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-6.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-8.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1432-9.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1492-1.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1492-2.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1492-3.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1492-4.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1503-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-13.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-14.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-20.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-21.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-23.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-25.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1503-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1551-4.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1551-6.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1551-7.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1551-8.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1585-1.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-10.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-2.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-3.png",
+      "instances": 2
+    },
+    {
+      "image": "items/1585-4.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-5.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-7.png",
+      "instances": 1
+    },
+    {
+      "image": "items/1585-9.png",
+      "instances": 1
+    }
+  ]
+}

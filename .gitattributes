@@ -1,0 +1,3 @@
+# Preserve extracted assets and JSON byte-for-byte.
+* -text
+*.png binary
